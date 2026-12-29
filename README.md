@@ -1,8 +1,12 @@
 # CrossClimatePV
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21918701.svg)](https://doi.org/10.5281/zenodo.21918701)
+[![Release](https://img.shields.io/github/v/release/shahoismael/crossclimatepv)](https://github.com/shahoismael/crossclimatepv/releases)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-split%20labels-yellow)](https://huggingface.co/datasets/shahoismael/crossclimatepv-protocol)
 [![Code license](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
 [![Data license](https://img.shields.io/badge/derived%20data-CC--BY--4.0-blue.svg)](LICENSE-DATA)
+[![MATLAB](https://img.shields.io/badge/MATLAB-R2025b-orange.svg)](ENVIRONMENT.md)
+[![Python](https://img.shields.io/badge/Python-3.10-3776AB.svg)](requirements.txt)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--6403--7748-A6CE39.svg)](https://orcid.org/0000-0002-6403-7748)
 
 An open benchmark that measures how much skill photovoltaic power forecasting
@@ -65,6 +69,9 @@ data/       empty; place the source archives here
 
 `results/site_results.csv.gz` has one row for each test site, model, seed, training set
 and test set. [ENVIRONMENT.md](ENVIRONMENT.md) explains the names of the sets.
+
+The split label of every record is on
+[Hugging Face](https://huggingface.co/datasets/shahoismael/crossclimatepv-protocol).
 
 ## How to reproduce
 
