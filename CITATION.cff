@@ -1,57 +1,27 @@
 cff-version: 1.2.0
-title: >-
-  CrossClimatePV: A Controlled Multi-Climate Benchmark Showing Climate Outweighs Every Dataset Artifact Tested in Photovoltaic Power Forecasting
-message: >-
-  If you use CrossClimatePV, please cite both this software release and
-  the paper listed under preferred-citation.
+title: "CrossClimatePV: a benchmark for photovoltaic power forecasting across climates"
+message: "If you use CrossClimatePV, please cite it using this metadata."
 type: software
 authors:
   - given-names: Shaho
     family-names: Ismael Hassen
     email: shaho.hassen@su.edu.krd
     affiliation: Salahaddin University-Erbil
-    orcid: 'https://orcid.org/0000-0002-6403-7748'
-repository-code: 'https://github.com/shahoismael/crossclimatepv'
+    orcid: "https://orcid.org/0000-0002-6403-7748"
+repository-code: "https://github.com/shahoismael/crossclimatepv"
 doi: 10.5281/zenodo.21918701
-identifiers:
-  - type: doi
-    value: 10.5281/zenodo.21918701
-    description: Zenodo concept DOI, always resolves to the latest release
-  - type: doi
-    value: 10.5281/zenodo.22696681
-    description: Zenodo archive of the v1.1.0 release
 abstract: >-
-  A harmonized cross-climate benchmark for photovoltaic power
-  forecasting. Four public archives spanning five Koppen climate
-  zones and 345 scored sites are reduced to one schema, one
-  chronological split, one common feature set and one evaluation
-  protocol, so that models can be compared across climates rather
-  than on a single convenience site. Ships the frozen protocol
-  definitions, per-site capacity normalization constants,
-  rare-event labels, five baselines and all per-site results.
+  An open benchmark that measures how much skill photovoltaic power forecasting models
+  lose at new sites and tests why. Four public archives in five Koppen climate zones,
+  with 345 scored sites, are evaluated under one protocol. Includes split dates, site
+  capacities, code and results for each site. No source data are included.
 keywords:
-  - photovoltaic power forecasting
-  - cross-climate generalization
-  - benchmark
-  - Koppen climate zones
-  - rare-event forecasting
-  - forecast skill score
+  - solar forecasting
   - transfer learning
-  - reproducibility
+  - domain generalization
+  - sampling interval
+  - clear-sky persistence
+  - forecast skill
 license: Apache-2.0
-license-url: 'https://github.com/shahoismael/crossclimatepv/blob/main/LICENSE'
-version: 1.1.0
-date-released: '2026-09-10'
-
-preferred-citation:
-  type: article
-  title: >-
-    CrossClimatePV: A Controlled Multi-Climate Benchmark Showing Climate Outweighs Every Dataset Artifact Tested in Photovoltaic Power Forecasting
-  authors:
-    - given-names: Shaho
-      family-names: Ismael Hassen
-      email: shaho.hassen@su.edu.krd
-      orcid: 'https://orcid.org/0000-0002-6403-7748'
-  journal: Neural Computing and Applications
-  year: 2026
-  status: submitted
+version: 2.0.0
+date-released: "2026-12-29"

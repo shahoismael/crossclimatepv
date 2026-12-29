@@ -1,181 +1,87 @@
 # CrossClimatePV
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21918701.svg)](https://doi.org/10.5281/zenodo.21918701)
-[![License](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
-[![Data](https://img.shields.io/badge/derived%20data-CC--BY--4.0-blue.svg)](LICENSE-DATA)
-[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20protocol%20labels-crossclimatepv--protocol-yellow)](https://huggingface.co/datasets/shahoismael/crossclimatepv-protocol)
+[![Code license](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
+[![Data license](https://img.shields.io/badge/derived%20data-CC--BY--4.0-blue.svg)](LICENSE-DATA)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0002--6403--7748-A6CE39.svg)](https://orcid.org/0000-0002-6403-7748)
 
-A harmonized cross-climate benchmark for photovoltaic power forecasting.
-Four public archives, **five Köppen climate zones**, 345 scored sites,
-23,312,924 rows, one evaluation protocol.
+An open benchmark that measures how much skill photovoltaic power forecasting
+models lose at new sites, and tests why. Models are trained on one public archive
+and tested on all four, under one protocol.
 
-> **The headline result.** Every deep learning model tested is useful in the
-> climate it was trained on and worse than useless outside it. Pooled across
-> targets, skill against naive persistence goes from **+0.055 to −0.106**
-> (MLP), **+0.066 to −0.143** (LSTM) and **+0.063 to −0.180** (Transformer).
-> Negative skill means the model is beaten by assuming the next value equals
-> the current one.
+> **Use version 2.0.0 or later.** Versions 1.x contained errors in the imported
+> data, and their results should not be used. See [CHANGELOG.md](CHANGELOG.md).
 
-**Status:** research code accompanying a manuscript under review. The protocol
-is frozen at v1.x and will not change under this major version.
+## Data
 
----
-
-## Why this exists
-
-Most PV forecasting papers validate on one site, or on several sites from one
-provider in one climate. That design cannot detect a failure to generalize,
-because there is nothing to generalize to. CrossClimatePV harmonizes four
-independent archives into a single schema and a single protocol so that a
-model can be trained in one climate and scored in another.
-
-The four archives were not built to be compared. Making them comparable is
-most of the work: different sampling intervals, different weather coverage,
-different metering conventions, capacities spanning three orders of magnitude.
-
-## The datasets
-
-| Dataset | Location | Köppen | Sites available | Sites scored | Native res. | Rows |
+| Archive | Location | Köppen zone | Sites | Scored | Interval | Rows |
 |---|---|---|---|---|---|---|
-| DKASC | Alice Springs, AU | BWh | 1 | 1 | 15 min | 423,510 |
+| DKASC (array 14) | Alice Springs, Australia | BWh | 1 | 1 | 15 min | 584,689 |
 | HKUST | Hong Kong | Cwa | 60 | 37 | 15 min | 4,711,971 |
-| Ausgrid | New South Wales, AU | Cfa | 300 | 300 | 30 min | 15,778,512 |
-| PVDAQ | United States | BSk, BWh, Cfa, Dfb | 8 | 7 | 15 min | 2,398,931 |
-| **Total** | | **5 distinct classes** | **369** | **345** | | **23,312,924** |
+| Ausgrid | Sydney region, Australia | Cfa | 300 | 299 | 30 min | 15,778,512 |
+| PVDAQ | United States | BSk, BWh, Cfa, Dfb | 8 | 8 | 15 min | 2,326,533 |
+| Total | | 5 zones | 369 | 345 | | 23,401,705 |
 
-Five distinct Köppen classes across four datasets: BWh, Cwa, Cfa, BSk and Dfb.
-PVDAQ spans four classes on its own, two of which overlap DKASC's and
-Ausgrid's, so its distinct contribution is the continental and cold-semi-arid
-zones.
+**No source data are included.** Obtain each archive from its provider. Links and
+terms are in [LICENSE-DATA](LICENSE-DATA).
 
-**No source data is redistributed here.** Each archive must be obtained from
-its original provider. See [LICENSE-DATA](LICENSE-DATA) for terms and
-attribution.
+## Protocol
 
-## The protocol
+- **Splits:** chronological 70/15/15, no shuffling. Each PVDAQ system is split on its
+  own record.
+- **Normalization:** power divided by the 99.5th percentile of positive output of the
+  site.
+- **Models:** MLP, LSTM, Transformer and gradient boosting, with at most 100,000
+  training examples.
+- **Horizons:** one step (15 or 30 min), 30, 60 and 180 min.
+- **References:** persistence, clear-sky persistence, and a combination of clear-sky
+  persistence with the average conditions of the site.
+- **Skill score:** `1 - RMSE_model / RMSE_reference`, per site, on the same records.
+- **Seeds:** 42, 7 and 123, and also 2024 and 99 for the one-step transfer matrix.
 
-- **Splits.** Chronological 70/15/15, no shuffling. PVDAQ uses a per-site
-  split because its systems were commissioned across 2007–2023. This is a
-  disclosed asymmetry.
-- **Capacity normalization.** Per site, `c_i = percentile_99.5(p_i > 0)`.
-  Positive by construction; sites with no positive reading are excluded rather
-  than divided by zero.
-- **Common feature set.** Five features: normalized power, plus sin/cos of
-  hour and sin/cos of day-of-year. Weather is deliberately excluded, because
-  cross-climate transfer is not computable without a shared input width. The
-  cost of that decision is measured twice, not assumed: in-climate by the
-  weather ablation, and across climates by Control F.
-- **Metric.** Forecast skill score against naive persistence,
-  `SS = 1 − RMSE_model / RMSE_persistence`, on identical test rows.
-- **Rare events.** Labelled by an inverter-clipping proxy and a
-  cloud-transient proxy, with a 405-setting sensitivity sweep behind the
-  chosen thresholds.
-- **Budgets.** 100,000 training examples for the sequence models and the
-  gradient-boosting learner; 150,000 rows for the MLP, whose unit is a row
-  rather than an eight-step window. Three seeds (42, 7, 123).
+## Main results
 
-## What it measures
+The transfer gap is the pooled skill in the training archive minus the pooled skill in
+the other archives, relative to persistence.
 
-| Experiment | Design |
-|---|---|
-| Transfer matrix | 4 sources × 4 targets, 3 models, 3 seeds |
-| Leave-one-climate-out | train on 3 pooled, evaluate on the held-out 4th |
-| Horizon sweep | 15 / 30 / 60 / 180 minutes |
-| Rare-event sensitivity | 405 threshold settings per dataset |
-| Weather ablation | common features vs. common + weather |
-| Confound controls | six controls isolating each candidate explanation |
+| Condition | MLP | LSTM | Transformer | Gradient boosting |
+|---|---|---|---|---|
+| One step, native intervals | 0.081 | 0.135 | 0.224 | 0.107 |
+| One step, all archives at 30 min | 0.037 | 0.065 | 0.073 | 0.056 |
+| 180 min, native intervals | 0.094 | 0.133 | 0.140 | 0.114 |
+| 180 min, 30 min data and site clear-sky profile | 0.022 | 0.015 | 0.022 | 0.036 |
 
-## Results
+All tables are in [results/tables.md](results/tables.md) and
+[results/supporting_tables.md](results/supporting_tables.md).
 
-See [leaderboard.md](leaderboard.md) for the full tables and submission rules.
-
-**Skill rises with horizon in 12 of 12 dataset-model combinations**, from
-+0.052 pooled at the shortest available horizon to +0.369 at three hours.
-Persistence's dominance is a property of the one-step interval, not of the
-method.
-
-**Rare-event degradation is universal.** 60 of 60 transfer cells are worse on
-rare events. The effect is carried entirely by cloud transients, positive in
-540 of 540 threshold settings. The clipping proxy runs the other way: models
-are *better* on clipped rows, because a flat ceiling at rated output is
-trivially predictable.
-
-**Climate outweighs every dataset artifact tested.** Climate is collinear with
-sampling interval, installation class and site count across four archives, so
-six controls test each candidate explanation directly:
-
-| Control | Gap | Verdict |
-|---|---|---|
-| Baseline | 0.109 | reference |
-| Matched resolution, all at 30 min | 0.200 | excluded: gap doubles |
-| Matched site count, Ausgrid cut to 37 | 0.132 | excluded: gap does not close (0.085 under median pooling) |
-| Smart persistence baseline | 13–140% worse than naive | excluded: naive was the harder baseline |
-| Within-dataset, only site identity differs | 0.006 | excluded: 18× smaller |
-| Capacity class within PVDAQ | 0.029 | partially attributed, about a quarter |
-| Adding irradiance, identical rows (3 archives) | 0.105 -> 0.355 | excluded: enriching features widens the gap |
-
-Five explanations excluded, one quantified. The remainder is the joint
-contribution of climate zone and the data provenance that travels with it, and
-four datasets cannot separate those two. Doing so needs one installation class
-and one instrumentation standard deployed across multiple Köppen zones, which
-no public PV dataset currently provides.
-
-## Repository layout
+## Contents
 
 ```
-protocol/     frozen split definitions, capacity constants, rare-event counts
-results/      per-site results for every model, seed and experiment
-models/       baseline model definitions
-evaluation/   metrics, statistical tests, figure generation
-data/         empty. Place your own copies of the source archives here,
-              or set CROSSCLIMATEPV_DATA to wherever they already are
-*.m           MATLAB pipeline, in run order (see ENVIRONMENT.md)
+code/       data import, networks, gradient boosting, controls, statistics, figures
+protocol/   split dates, site capacities, list of scored sites
+results/    result files, tables, and errors for each site, model and seed
+data/       empty; place the source archives here
 ```
 
-## Reproducing
+`results/site_results.csv.gz` has one row for each test site, model, seed, training set
+and test set. [ENVIRONMENT.md](ENVIRONMENT.md) explains the names of the sets.
 
-1. Obtain the four archives from their original providers (see
-   [LICENSE-DATA](LICENSE-DATA)).
-2. Place them under `data/`, or anywhere you like and point
-   `CROSSCLIMATEPV_DATA` at it. No script hardcodes a path. Then run
-   `run_harmonization.m`. A correct harmonization gives 23,312,924 rows
-   across 369 sites.
-3. Pin the evaluation with the files in `protocol/`. Do not recompute the
-   splits or the capacity constants.
-4. Run the pipeline in the order given in [ENVIRONMENT.md](ENVIRONMENT.md).
+## How to reproduce
 
-For row-exact reproduction, join against the protocol labels on Hugging Face,
-[`shahoismael/crossclimatepv-protocol`](https://huggingface.co/datasets/shahoismael/crossclimatepv-protocol).
-That dataset carries `split` and `is_rare_event` for all 23,312,924 rows keyed
-on `(site_id, timestamp)`, and contains no measurements. The `protocol/` files
-here are enough to rebuild the evaluation; the labels remove any ambiguity
-about which rows were scored.
+1. Download the four archives and place them in `data/`, or set the environment
+   variable `CROSSCLIMATEPV_DATA` to their folder.
+2. Install the Python packages with `pip install -r requirements.txt`.
+3. Run the scripts in the order given in [ENVIRONMENT.md](ENVIRONMENT.md).
 
-MATLAB R2025b with the Deep Learning Toolbox, and Python 3.11. The Statistics
-and Machine Learning Toolbox is not required. Every statistical test runs in
-Python.
+## Citation
 
-## Submitting a method
+> Ismael Hassen, S. (2026). *CrossClimatePV* (Version 2.0.0) [Software and data].
+> Zenodo. https://doi.org/10.5281/zenodo.21918701
 
-Pull requests welcome. Report **both** columns: same-climate and transferred.
-A method that only reports the first has not been evaluated on what this
-benchmark measures. Rules in [leaderboard.md](leaderboard.md).
-
-## Citing
-
-Cite the paper. If you use the code, protocol files or results directly, cite
-the archive as well. Machine-readable metadata is in
+The paper is in preparation, and its reference will be added here. See
 [CITATION.cff](CITATION.cff).
 
-> Ismael Hassen, S. *CrossClimatePV: A Controlled Multi-Climate Benchmark
-> Showing Climate Outweighs Every Dataset Artifact Tested in Photovoltaic
-> Power Forecasting.* Manuscript under review, 2026.
+## License
 
-> Ismael Hassen, S. *CrossClimatePV* (v1.1.0). Zenodo, 2026.
-> https://doi.org/10.5281/zenodo.21918701
-
-## Licence
-
-Code is Apache-2.0 ([LICENSE](LICENSE)). Derived protocol and result files are
-CC BY 4.0, subject to each source archive's own terms
-([LICENSE-DATA](LICENSE-DATA)). No source data is redistributed.
+Code: [Apache-2.0](LICENSE). Derived protocol and result files:
+[CC BY 4.0](LICENSE-DATA), subject to the terms of each source archive.

@@ -1,0 +1,325 @@
+Set,Ref,Question,Model,Test,sites,A,B,rb,p,fam,p_holm
+one step,pers,same vs transferred,MLP,HKUST,37,0.06376175,0.001894683,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+one step,pers,same vs transferred,MLP,Ausgrid,299,0.14542675,0.06314739,0.9719955406911929,4.504337912157678e-48,same vs transferred,4.05390412094191e-47
+one step,pers,same vs transferred,MLP,PVDAQ,8,0.11629557,0.019129924,1.0,0.0078125,same vs transferred,0.03125
+one step,pers,same vs transferred,LSTM,HKUST,37,0.06696902,-0.0059291595,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+one step,pers,same vs transferred,LSTM,Ausgrid,299,0.16652705,0.023119032,0.9984838350055741,1.2479118917184577e-50,same vs transferred,1.2479118917184578e-49
+one step,pers,same vs transferred,LSTM,PVDAQ,8,0.115032114,-0.007594904,1.0,0.0078125,same vs transferred,0.03125
+one step,pers,same vs transferred,Transformer,HKUST,37,0.07410687,-0.05976445,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+one step,pers,same vs transferred,Transformer,Ausgrid,299,0.16709451,-0.0696246,1.0,8.866173003076835e-51,same vs transferred,1.0639407603692203e-49
+one step,pers,same vs transferred,Transformer,PVDAQ,8,0.10883613,-0.050879784,1.0,0.0078125,same vs transferred,0.03125
+one step,pers,same vs transferred,GBM,HKUST,37,0.068710625,0.010435712,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+one step,pers,same vs transferred,GBM,Ausgrid,299,0.18195325,0.06862698,0.9996432552954292,9.609154235876091e-51,same vs transferred,1.0639407603692203e-49
+one step,pers,same vs transferred,GBM,PVDAQ,8,0.13850662,0.041755397,1.0,0.0078125,same vs transferred,0.03125
+one step,pers,between models,MLP vs LSTM,HKUST,37,0.001894683,-0.0059291595,0.8805120910384068,1.6538251657038927e-07,between models,1.3230601325631142e-06
+one step,pers,between models,MLP vs Transformer,HKUST,37,0.001894683,-0.05976445,1.0,1.4551915228366852e-11,between models,1.8917489796876907e-10
+one step,pers,between models,MLP vs GBM,HKUST,37,0.001894683,0.010435712,-0.8207681365576103,1.994820195250213e-06,between models,1.3963741366751492e-05
+one step,pers,between models,LSTM vs Transformer,HKUST,37,-0.0059291595,-0.05976445,1.0,1.4551915228366852e-11,between models,1.8917489796876907e-10
+one step,pers,between models,LSTM vs GBM,HKUST,37,-0.0059291595,0.010435712,-0.9971550497866287,2.9103830456733704e-11,between models,2.9103830456733704e-10
+one step,pers,between models,Transformer vs GBM,HKUST,37,-0.05976445,0.010435712,-1.0,1.4551915228366852e-11,between models,1.8917489796876907e-10
+one step,pers,between models,MLP vs LSTM,Ausgrid,299,0.06314739,0.023119032,0.9870680044593088,1.6096765474547872e-49,between models,2.253547166436702e-48
+one step,pers,between models,MLP vs Transformer,Ausgrid,299,0.06314739,-0.0696246,1.0,8.866173003076835e-51,between models,1.5959111405538303e-49
+one step,pers,between models,MLP vs GBM,Ausgrid,299,0.06314739,0.06862698,-0.37114827201783723,2.6582266362216125e-08,between models,2.392403972599451e-07
+one step,pers,between models,LSTM vs Transformer,Ausgrid,299,0.023119032,-0.0696246,1.0,8.866173003076835e-51,between models,1.5959111405538303e-49
+one step,pers,between models,LSTM vs GBM,Ausgrid,299,0.023119032,0.06862698,-0.9969230769230769,1.7732278040440117e-50,between models,2.6598417060660176e-49
+one step,pers,between models,Transformer vs GBM,Ausgrid,299,-0.0696246,0.06862698,-1.0,8.866173003076835e-51,between models,1.5959111405538303e-49
+one step,pers,between models,MLP vs LSTM,PVDAQ,8,0.019129924,-0.007594904,0.8888888888888888,0.0234375,between models,0.046875
+one step,pers,between models,MLP vs Transformer,PVDAQ,8,0.019129924,-0.050879784,1.0,0.0078125,between models,0.046875
+one step,pers,between models,MLP vs GBM,PVDAQ,8,0.019129924,0.041755397,-1.0,0.0078125,between models,0.046875
+one step,pers,between models,LSTM vs Transformer,PVDAQ,8,-0.007594904,-0.050879784,1.0,0.0078125,between models,0.046875
+one step,pers,between models,LSTM vs GBM,PVDAQ,8,-0.007594904,0.041755397,-1.0,0.0078125,between models,0.046875
+one step,pers,between models,Transformer vs GBM,PVDAQ,8,-0.050879784,0.041755397,-1.0,0.0078125,between models,0.046875
+one step,pers,"zero, same",MLP,HKUST,37,0.06376175,0.0,0.9971550497866287,2.9103830456733704e-11,zero,4.0745362639427185e-10
+one step,pers,"zero, transferred",MLP,HKUST,37,0.001894683,0.0,0.22617354196301565,0.2363829233654542,zero,0.9455316934618168
+one step,pers,"zero, same",MLP,Ausgrid,299,0.14542675,0.0,0.975072463768116,2.2911398908653387e-48,zero,4.1856019207930934e-47
+one step,pers,"zero, transferred",MLP,Ausgrid,299,0.06314739,0.0,0.9752508361204013,2.202948379364786e-48,zero,4.1856019207930934e-47
+one step,pers,"zero, same",MLP,PVDAQ,8,0.11629557,0.0,1.0,0.0078125,zero,0.0859375
+one step,pers,"zero, transferred",MLP,PVDAQ,8,0.019129924,0.0,0.5,0.25,zero,0.9455316934618168
+one step,pers,"zero, same",LSTM,HKUST,37,0.06696902,0.0,0.9971550497866287,2.9103830456733704e-11,zero,4.0745362639427185e-10
+one step,pers,"zero, transferred",LSTM,HKUST,37,-0.0059291595,0.0,-0.021337126600284494,0.9169038708932931,zero,1.0
+one step,pers,"zero, same",LSTM,Ausgrid,299,0.16652705,0.0,0.9865328874024526,1.8133653456647066e-49,zero,3.9499975866486135e-48
+one step,pers,"zero, transferred",LSTM,Ausgrid,299,0.023119032,0.0,0.6553400222965441,9.062688293542437e-23,zero,1.5406570099022142e-21
+one step,pers,"zero, same",LSTM,PVDAQ,8,0.115032114,0.0,1.0,0.0078125,zero,0.0859375
+one step,pers,"zero, transferred",LSTM,PVDAQ,8,-0.007594904,0.0,0.05555555555555555,0.9453125,zero,1.0
+one step,pers,"zero, same",Transformer,HKUST,37,0.07410687,0.0,1.0,1.4551915228366852e-11,zero,2.3283064365386963e-10
+one step,pers,"zero, transferred",Transformer,HKUST,37,-0.05976445,0.0,-0.9260312944523471,1.5555997379124165e-08,zero,1.8667196854948997e-07
+one step,pers,"zero, same",Transformer,Ausgrid,299,0.16709451,0.0,0.986577480490524,1.7954534484766426e-49,zero,3.9499975866486135e-48
+one step,pers,"zero, transferred",Transformer,Ausgrid,299,-0.0696246,0.0,-0.9998216276477147,9.230223730289449e-51,zero,2.1493974999965595e-49
+one step,pers,"zero, same",Transformer,PVDAQ,8,0.10883613,0.0,1.0,0.0078125,zero,0.0859375
+one step,pers,"zero, transferred",Transformer,PVDAQ,8,-0.050879784,0.0,-0.6666666666666666,0.109375,zero,0.546875
+one step,pers,"zero, same",GBM,HKUST,37,0.068710625,0.0,1.0,1.4551915228366852e-11,zero,2.3283064365386963e-10
+one step,pers,"zero, transferred",GBM,HKUST,37,0.010435712,0.0,0.3883357041251778,0.039174906312837265,zero,0.2350494378770236
+one step,pers,"zero, same",GBM,Ausgrid,299,0.18195325,0.0,0.9999554069119286,8.955822916652332e-51,zero,2.1493974999965595e-49
+one step,pers,"zero, transferred",GBM,Ausgrid,299,0.06862698,0.0,0.9863099219620959,1.90562844632913e-49,zero,3.9499975866486135e-48
+one step,pers,"zero, same",GBM,PVDAQ,8,0.13850662,0.0,1.0,0.0078125,zero,0.0859375
+one step,pers,"zero, transferred",GBM,PVDAQ,8,0.041755397,0.0,1.0,0.0078125,zero,0.0859375
+one step,cs,same vs transferred,MLP,HKUST,37,0.024175584,-0.040263414,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+one step,cs,same vs transferred,MLP,Ausgrid,299,-0.02131873,-0.12077357,0.9735117056856187,3.229115413218828e-48,same vs transferred,2.906203871896945e-47
+one step,cs,same vs transferred,MLP,PVDAQ,8,0.065058604,-0.03788315,1.0,0.0078125,same vs transferred,0.03125
+one step,cs,same vs transferred,LSTM,HKUST,37,0.027508046,-0.04843668,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+one step,cs,same vs transferred,LSTM,Ausgrid,299,0.0037296312,-0.16888508,0.9991527313266444,1.0732967258444084e-50,same vs transferred,1.0732967258444084e-49
+one step,cs,same vs transferred,LSTM,PVDAQ,8,0.0636761,-0.06630723,1.0,0.0078125,same vs transferred,0.03125
+one step,cs,same vs transferred,Transformer,HKUST,37,0.03489784,-0.10457414,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+one step,cs,same vs transferred,Transformer,Ausgrid,299,0.0042958246,-0.2801005,1.0,8.866173003076835e-51,same vs transferred,1.0639407603692203e-49
+one step,cs,same vs transferred,Transformer,PVDAQ,8,0.057005085,-0.1121454,1.0,0.0078125,same vs transferred,0.03125
+one step,cs,same vs transferred,GBM,HKUST,37,0.02929277,-0.03136947,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+one step,cs,same vs transferred,GBM,Ausgrid,299,0.021724217,-0.11460144,0.9996432552954292,9.609154235876091e-51,same vs transferred,1.0639407603692203e-49
+one step,cs,same vs transferred,GBM,PVDAQ,8,0.088785514,-0.013873972,1.0,0.0078125,same vs transferred,0.03125
+one step,cs,between models,MLP vs LSTM,HKUST,37,-0.040263414,-0.04843668,0.8805120910384068,1.6538251657038927e-07,between models,1.3230601325631142e-06
+one step,cs,between models,MLP vs Transformer,HKUST,37,-0.040263414,-0.10457414,1.0,1.4551915228366852e-11,between models,1.8917489796876907e-10
+one step,cs,between models,MLP vs GBM,HKUST,37,-0.040263414,-0.03136947,-0.8150782361308677,2.4650507839396596e-06,between models,1.7255355487577617e-05
+one step,cs,between models,LSTM vs Transformer,HKUST,37,-0.04843668,-0.10457414,1.0,1.4551915228366852e-11,between models,1.8917489796876907e-10
+one step,cs,between models,LSTM vs GBM,HKUST,37,-0.04843668,-0.03136947,-0.9971550497866287,2.9103830456733704e-11,between models,2.9103830456733704e-10
+one step,cs,between models,Transformer vs GBM,HKUST,37,-0.10457414,-0.03136947,-1.0,1.4551915228366852e-11,between models,1.8917489796876907e-10
+one step,cs,between models,MLP vs LSTM,Ausgrid,299,-0.12077357,-0.16888508,0.9889855072463768,1.0497468648066512e-49,between models,1.4696456107293117e-48
+one step,cs,between models,MLP vs Transformer,Ausgrid,299,-0.12077357,-0.2801005,1.0,8.866173003076835e-51,between models,1.5959111405538303e-49
+one step,cs,between models,MLP vs GBM,Ausgrid,299,-0.12077357,-0.11460144,-0.36432552954292086,4.752788406600063e-08,between models,4.277509565940057e-07
+one step,cs,between models,LSTM vs Transformer,Ausgrid,299,-0.16888508,-0.2801005,1.0,8.866173003076835e-51,between models,1.5959111405538303e-49
+one step,cs,between models,LSTM vs GBM,Ausgrid,299,-0.16888508,-0.11460144,-0.997190635451505,1.6696469942871246e-50,between models,2.5044704914306868e-49
+one step,cs,between models,Transformer vs GBM,Ausgrid,299,-0.2801005,-0.11460144,-1.0,8.866173003076835e-51,between models,1.5959111405538303e-49
+one step,cs,between models,MLP vs LSTM,PVDAQ,8,-0.03788315,-0.06630723,0.8888888888888888,0.0234375,between models,0.046875
+one step,cs,between models,MLP vs Transformer,PVDAQ,8,-0.03788315,-0.1121454,1.0,0.0078125,between models,0.046875
+one step,cs,between models,MLP vs GBM,PVDAQ,8,-0.03788315,-0.013873972,-1.0,0.0078125,between models,0.046875
+one step,cs,between models,LSTM vs Transformer,PVDAQ,8,-0.06630723,-0.1121454,1.0,0.0078125,between models,0.046875
+one step,cs,between models,LSTM vs GBM,PVDAQ,8,-0.06630723,-0.013873972,-1.0,0.0078125,between models,0.046875
+one step,cs,between models,Transformer vs GBM,PVDAQ,8,-0.1121454,-0.013873972,-1.0,0.0078125,between models,0.046875
+one step,cs,"zero, same",MLP,HKUST,37,0.024175584,0.0,0.8150782361308677,2.4650507839396596e-06,zero,3.2045660191215575e-05
+one step,cs,"zero, transferred",MLP,HKUST,37,-0.040263414,0.0,-0.8122332859174964,2.736429451033473e-06,zero,3.2837153412401676e-05
+one step,cs,"zero, same",MLP,Ausgrid,299,-0.02131873,0.0,-0.4432552954292085,3.067841406687115e-11,zero,5.522114532036807e-10
+one step,cs,"zero, transferred",MLP,Ausgrid,299,-0.12077357,0.0,-0.9567447045707915,1.245066995079135e-46,zero,2.7391473891740972e-45
+one step,cs,"zero, same",MLP,PVDAQ,8,0.065058604,0.0,0.9444444444444444,0.015625,zero,0.09375
+one step,cs,"zero, transferred",MLP,PVDAQ,8,-0.03788315,0.0,-0.6111111111111112,0.1484375,zero,0.296875
+one step,cs,"zero, same",LSTM,HKUST,37,0.027508046,0.0,0.8492176386913229,6.513437256217003e-07,zero,9.770155884325504e-06
+one step,cs,"zero, transferred",LSTM,HKUST,37,-0.04843668,0.0,-0.903271692745377,5.420588422566652e-08,zero,8.672941476106644e-07
+one step,cs,"zero, same",LSTM,Ausgrid,299,0.0037296312,0.0,0.21190635451505016,0.0014935134491881282,zero,0.014935134491881281
+one step,cs,"zero, transferred",LSTM,Ausgrid,299,-0.16888508,0.0,-0.9805574136008919,6.830213731883238e-49,zero,1.5709491583331446e-47
+one step,cs,"zero, same",LSTM,PVDAQ,8,0.0636761,0.0,1.0,0.0078125,zero,0.0625
+one step,cs,"zero, transferred",LSTM,PVDAQ,8,-0.06630723,0.0,-0.8333333333333334,0.0390625,zero,0.1171875
+one step,cs,"zero, same",Transformer,HKUST,37,0.03489784,0.0,0.9658605974395448,1.0186340659856796e-09,zero,1.7316779121756554e-08
+one step,cs,"zero, transferred",Transformer,HKUST,37,-0.10457414,0.0,-1.0,1.4551915228366852e-11,zero,2.764863893389702e-10
+one step,cs,"zero, same",Transformer,Ausgrid,299,0.0042958246,0.0,0.21016722408026756,0.0016333989339949054,zero,0.014935134491881281
+one step,cs,"zero, transferred",Transformer,Ausgrid,299,-0.2801005,0.0,-0.999108138238573,1.0841401568890568e-50,zero,2.6019363765337364e-49
+one step,cs,"zero, same",Transformer,PVDAQ,8,0.057005085,0.0,0.9444444444444444,0.015625,zero,0.09375
+one step,cs,"zero, transferred",Transformer,PVDAQ,8,-0.1121454,0.0,-0.9444444444444444,0.015625,zero,0.09375
+one step,cs,"zero, same",GBM,HKUST,37,0.02929277,0.0,0.8463726884779517,7.32092303223908e-07,zero,1.0249292245134711e-05
+one step,cs,"zero, transferred",GBM,HKUST,37,-0.03136947,0.0,-0.6955903271692745,0.00010420967009849846,zero,0.001146306371083483
+one step,cs,"zero, same",GBM,Ausgrid,299,0.021724217,0.0,0.5309698996655519,1.7498719810424576e-15,zero,3.4997439620849155e-14
+one step,cs,"zero, transferred",GBM,Ausgrid,299,-0.11460144,0.0,-0.954113712374582,2.1958322881418267e-46,zero,4.611247805097836e-45
+one step,cs,"zero, same",GBM,PVDAQ,8,0.088785514,0.0,1.0,0.0078125,zero,0.0625
+one step,cs,"zero, transferred",GBM,PVDAQ,8,-0.013873972,0.0,-0.3888888888888889,0.3828125,zero,0.3828125
+one step at 30 min,pers,same vs transferred,MLP,HKUST,37,0.15919594,0.11515453,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+one step at 30 min,pers,same vs transferred,MLP,Ausgrid,299,0.14542675,0.11127026,0.96396878483835,2.601134822473271e-47,same vs transferred,2.341021340225944e-46
+one step at 30 min,pers,same vs transferred,MLP,PVDAQ,8,0.21311584,0.12792988,1.0,0.0078125,same vs transferred,0.03125
+one step at 30 min,pers,same vs transferred,LSTM,HKUST,37,0.15910383,0.10560531,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+one step at 30 min,pers,same vs transferred,LSTM,Ausgrid,299,0.16652705,0.10154608,1.0,8.866173003076835e-51,same vs transferred,1.0639407603692203e-49
+one step at 30 min,pers,same vs transferred,LSTM,PVDAQ,8,0.21339932,0.11737947,1.0,0.0078125,same vs transferred,0.03125
+one step at 30 min,pers,same vs transferred,Transformer,HKUST,37,0.16455834,0.09965314,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+one step at 30 min,pers,same vs transferred,Transformer,Ausgrid,299,0.16709451,0.09422805,1.0,8.866173003076835e-51,same vs transferred,1.0639407603692203e-49
+one step at 30 min,pers,same vs transferred,Transformer,PVDAQ,8,0.20612994,0.106518894,1.0,0.0078125,same vs transferred,0.03125
+one step at 30 min,pers,same vs transferred,GBM,HKUST,37,0.15689358,0.12034646,0.9971550497866287,2.9103830456733704e-11,same vs transferred,1.4551915228366852e-10
+one step at 30 min,pers,same vs transferred,GBM,Ausgrid,299,0.18195325,0.124218486,0.9999108138238573,9.046375298070982e-51,same vs transferred,1.0639407603692203e-49
+one step at 30 min,pers,same vs transferred,GBM,PVDAQ,8,0.22900009,0.14330372,1.0,0.0078125,same vs transferred,0.03125
+one step at 30 min,pers,between models,MLP vs LSTM,HKUST,37,0.11515453,0.10560531,0.9886201991465149,1.0186340659856796e-10,between models,9.167706593871117e-10
+one step at 30 min,pers,between models,MLP vs Transformer,HKUST,37,0.11515453,0.09965314,1.0,1.4551915228366852e-11,between models,1.7462298274040222e-10
+one step at 30 min,pers,between models,MLP vs GBM,HKUST,37,0.11515453,0.12034646,-0.7809388335704125,8.156042895279825e-06,between models,5.709230026695877e-05
+one step at 30 min,pers,between models,LSTM vs Transformer,HKUST,37,0.10560531,0.09965314,0.9004267425320057,6.271875463426113e-08,between models,5.01750037074089e-07
+one step at 30 min,pers,between models,LSTM vs GBM,HKUST,37,0.10560531,0.12034646,-0.9971550497866287,2.9103830456733704e-11,between models,2.9103830456733704e-10
+one step at 30 min,pers,between models,Transformer vs GBM,HKUST,37,0.09965314,0.12034646,-1.0,1.4551915228366852e-11,between models,1.7462298274040222e-10
+one step at 30 min,pers,between models,MLP vs LSTM,Ausgrid,299,0.11127026,0.10154608,0.948361204013378,7.5511159762207e-46,between models,1.132667396433105e-44
+one step at 30 min,pers,between models,MLP vs Transformer,Ausgrid,299,0.11127026,0.09422805,0.9894314381270903,9.502941404828386e-50,between models,1.6155000388208257e-48
+one step at 30 min,pers,between models,MLP vs GBM,Ausgrid,299,0.11127026,0.124218486,-0.8499442586399109,3.611935282772562e-37,between models,5.056709395881587e-36
+one step at 30 min,pers,between models,LSTM vs Transformer,Ausgrid,299,0.10154608,0.09422805,0.7868004459308807,4.284554688772952e-32,between models,5.569921095404838e-31
+one step at 30 min,pers,between models,LSTM vs GBM,Ausgrid,299,0.10154608,0.124218486,-0.9687848383500557,9.099016819572343e-48,between models,1.4558426911315748e-46
+one step at 30 min,pers,between models,Transformer vs GBM,Ausgrid,299,0.09422805,0.124218486,-0.9995540691192865,9.804387634313255e-51,between models,1.764789774176386e-49
+one step at 30 min,pers,between models,MLP vs LSTM,PVDAQ,8,0.12792988,0.11737947,0.6666666666666666,0.109375,between models,0.109375
+one step at 30 min,pers,between models,MLP vs Transformer,PVDAQ,8,0.12792988,0.106518894,0.9444444444444444,0.015625,between models,0.078125
+one step at 30 min,pers,between models,MLP vs GBM,PVDAQ,8,0.12792988,0.14330372,-0.8333333333333334,0.0390625,between models,0.078125
+one step at 30 min,pers,between models,LSTM vs Transformer,PVDAQ,8,0.11737947,0.106518894,0.8888888888888888,0.0234375,between models,0.078125
+one step at 30 min,pers,between models,LSTM vs GBM,PVDAQ,8,0.11737947,0.14330372,-1.0,0.0078125,between models,0.046875
+one step at 30 min,pers,between models,Transformer vs GBM,PVDAQ,8,0.106518894,0.14330372,-0.9444444444444444,0.015625,between models,0.078125
+one step at 30 min,pers,"zero, same",MLP,HKUST,37,0.15919594,0.0,1.0,1.4551915228366852e-11,zero,2.3283064365386963e-10
+one step at 30 min,pers,"zero, transferred",MLP,HKUST,37,0.11515453,0.0,1.0,1.4551915228366852e-11,zero,2.3283064365386963e-10
+one step at 30 min,pers,"zero, same",MLP,Ausgrid,299,0.14542675,0.0,0.975072463768116,2.2911398908653387e-48,zero,4.1240518035576095e-47
+one step at 30 min,pers,"zero, transferred",MLP,Ausgrid,299,0.11127026,0.0,0.9824303232998886,4.511137628912483e-49,zero,8.571161494933717e-48
+one step at 30 min,pers,"zero, same",MLP,PVDAQ,8,0.21311584,0.0,1.0,0.0078125,zero,0.0625
+one step at 30 min,pers,"zero, transferred",MLP,PVDAQ,8,0.12792988,0.0,1.0,0.0078125,zero,0.0625
+one step at 30 min,pers,"zero, same",LSTM,HKUST,37,0.15910383,0.0,1.0,1.4551915228366852e-11,zero,2.3283064365386963e-10
+one step at 30 min,pers,"zero, transferred",LSTM,HKUST,37,0.10560531,0.0,0.9971550497866287,2.9103830456733704e-11,zero,2.9103830456733704e-10
+one step at 30 min,pers,"zero, same",LSTM,Ausgrid,299,0.16652705,0.0,0.9865328874024526,1.8133653456647066e-49,zero,4.0083657211077494e-48
+one step at 30 min,pers,"zero, transferred",LSTM,Ausgrid,299,0.10154608,0.0,0.9833221850613155,3.701531753069119e-49,zero,7.403063506138239e-48
+one step at 30 min,pers,"zero, same",LSTM,PVDAQ,8,0.21339932,0.0,1.0,0.0078125,zero,0.0625
+one step at 30 min,pers,"zero, transferred",LSTM,PVDAQ,8,0.11737947,0.0,1.0,0.0078125,zero,0.0625
+one step at 30 min,pers,"zero, same",Transformer,HKUST,37,0.16455834,0.0,1.0,1.4551915228366852e-11,zero,2.3283064365386963e-10
+one step at 30 min,pers,"zero, transferred",Transformer,HKUST,37,0.09965314,0.0,0.9857752489331437,1.4551915228366852e-10,zero,1.3096723705530167e-09
+one step at 30 min,pers,"zero, same",Transformer,Ausgrid,299,0.16709451,0.0,0.986577480490524,1.7954534484766426e-49,zero,4.0083657211077494e-48
+one step at 30 min,pers,"zero, transferred",Transformer,Ausgrid,299,0.09422805,0.0,0.9715942028985507,4.9187657988067436e-48,zero,8.361901857971464e-47
+one step at 30 min,pers,"zero, same",Transformer,PVDAQ,8,0.20612994,0.0,1.0,0.0078125,zero,0.0625
+one step at 30 min,pers,"zero, transferred",Transformer,PVDAQ,8,0.106518894,0.0,1.0,0.0078125,zero,0.0625
+one step at 30 min,pers,"zero, same",GBM,HKUST,37,0.15689358,0.0,1.0,1.4551915228366852e-11,zero,2.3283064365386963e-10
+one step at 30 min,pers,"zero, transferred",GBM,HKUST,37,0.12034646,0.0,1.0,1.4551915228366852e-11,zero,2.3283064365386963e-10
+one step at 30 min,pers,"zero, same",GBM,Ausgrid,299,0.18195325,0.0,0.9999554069119286,8.955822916652332e-51,zero,2.1493974999965595e-49
+one step at 30 min,pers,"zero, transferred",GBM,Ausgrid,299,0.124218486,0.0,0.9867112597547381,1.7427677048294563e-49,zero,4.0083657211077494e-48
+one step at 30 min,pers,"zero, same",GBM,PVDAQ,8,0.22900009,0.0,1.0,0.0078125,zero,0.0625
+one step at 30 min,pers,"zero, transferred",GBM,PVDAQ,8,0.14330372,0.0,1.0,0.0078125,zero,0.0625
+one step at 30 min,cs,same vs transferred,MLP,HKUST,37,0.029137537,-0.0219481,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+one step at 30 min,cs,same vs transferred,MLP,Ausgrid,299,-0.02131873,-0.062614635,0.9646376811594203,2.2487481584390744e-47,same vs transferred,2.023873342595167e-46
+one step at 30 min,cs,same vs transferred,MLP,PVDAQ,8,0.060402483,-0.04189077,1.0,0.0078125,same vs transferred,0.03125
+one step at 30 min,cs,same vs transferred,LSTM,HKUST,37,0.029158019,-0.03292428,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+one step at 30 min,cs,same vs transferred,LSTM,Ausgrid,299,0.0037296312,-0.07436264,1.0,8.866173003076835e-51,same vs transferred,1.0639407603692203e-49
+one step at 30 min,cs,same vs transferred,LSTM,PVDAQ,8,0.060379907,-0.054720946,1.0,0.0078125,same vs transferred,0.03125
+one step at 30 min,cs,same vs transferred,Transformer,HKUST,37,0.035358034,-0.039861836,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+one step at 30 min,cs,same vs transferred,Transformer,Ausgrid,299,0.0042958246,-0.08300726,1.0,8.866173003076835e-51,same vs transferred,1.0639407603692203e-49
+one step at 30 min,cs,same vs transferred,Transformer,PVDAQ,8,0.051789038,-0.067506045,1.0,0.0078125,same vs transferred,0.03125
+one step at 30 min,cs,same vs transferred,GBM,HKUST,37,0.026401732,-0.015899858,0.9971550497866287,2.9103830456733704e-11,same vs transferred,1.4551915228366852e-10
+one step at 30 min,cs,same vs transferred,GBM,Ausgrid,299,0.021724217,-0.047458183,0.9999108138238573,9.046375298070982e-51,same vs transferred,1.0639407603692203e-49
+one step at 30 min,cs,same vs transferred,GBM,PVDAQ,8,0.07920239,-0.023981286,1.0,0.0078125,same vs transferred,0.03125
+one step at 30 min,cs,between models,MLP vs LSTM,HKUST,37,-0.0219481,-0.03292428,0.9886201991465149,1.0186340659856796e-10,between models,9.167706593871117e-10
+one step at 30 min,cs,between models,MLP vs Transformer,HKUST,37,-0.0219481,-0.039861836,1.0,1.4551915228366852e-11,between models,1.7462298274040222e-10
+one step at 30 min,cs,between models,MLP vs GBM,HKUST,37,-0.0219481,-0.015899858,-0.786628733997155,6.7362707341089845e-06,between models,4.715389513876289e-05
+one step at 30 min,cs,between models,LSTM vs Transformer,HKUST,37,-0.03292428,-0.039861836,0.8975817923186344,7.243943400681019e-08,between models,5.795154720544815e-07
+one step at 30 min,cs,between models,LSTM vs GBM,HKUST,37,-0.03292428,-0.015899858,-0.9971550497866287,2.9103830456733704e-11,between models,2.9103830456733704e-10
+one step at 30 min,cs,between models,Transformer vs GBM,HKUST,37,-0.039861836,-0.015899858,-1.0,1.4551915228366852e-11,between models,1.7462298274040222e-10
+one step at 30 min,cs,between models,MLP vs LSTM,Ausgrid,299,-0.062614635,-0.07436264,0.9501449275362319,5.152588907408488e-46,between models,7.728883361112733e-45
+one step at 30 min,cs,between models,MLP vs Transformer,Ausgrid,299,-0.062614635,-0.08300726,0.9892084726867335,9.987889592197006e-50,between models,1.697941230673491e-48
+one step at 30 min,cs,between models,MLP vs GBM,Ausgrid,299,-0.062614635,-0.047458183,-0.8470457079152731,6.296924299842665e-37,between models,8.815694019779731e-36
+one step at 30 min,cs,between models,LSTM vs Transformer,Ausgrid,299,-0.07436264,-0.08300726,0.7859085841694537,5.021197656961539e-32,between models,6.52755695405e-31
+one step at 30 min,cs,between models,LSTM vs GBM,Ausgrid,299,-0.07436264,-0.047458183,-0.9686510590858417,9.369064394897647e-48,between models,1.4990503031836235e-46
+one step at 30 min,cs,between models,Transformer vs GBM,Ausgrid,299,-0.08300726,-0.047458183,-0.9994648829431438,1.0003569879459791e-50,between models,1.8006425783027626e-49
+one step at 30 min,cs,between models,MLP vs LSTM,PVDAQ,8,-0.04189077,-0.054720946,0.6666666666666666,0.109375,between models,0.109375
+one step at 30 min,cs,between models,MLP vs Transformer,PVDAQ,8,-0.04189077,-0.067506045,0.9444444444444444,0.015625,between models,0.078125
+one step at 30 min,cs,between models,MLP vs GBM,PVDAQ,8,-0.04189077,-0.023981286,-0.8333333333333334,0.0390625,between models,0.078125
+one step at 30 min,cs,between models,LSTM vs Transformer,PVDAQ,8,-0.054720946,-0.067506045,0.8888888888888888,0.0234375,between models,0.078125
+one step at 30 min,cs,between models,LSTM vs GBM,PVDAQ,8,-0.054720946,-0.023981286,-1.0,0.0078125,between models,0.046875
+one step at 30 min,cs,between models,Transformer vs GBM,PVDAQ,8,-0.067506045,-0.023981286,-0.9444444444444444,0.015625,between models,0.078125
+one step at 30 min,cs,"zero, same",MLP,HKUST,37,0.029137537,0.0,0.5561877667140825,0.0025367570342496037,zero,0.03297784144524485
+one step at 30 min,cs,"zero, transferred",MLP,HKUST,37,-0.0219481,0.0,-0.49359886201991465,0.00794298057735432,zero,0.0859375
+one step at 30 min,cs,"zero, same",MLP,Ausgrid,299,-0.02131873,0.0,-0.4432552954292085,3.067841406687115e-11,zero,5.828898672705518e-10
+one step at 30 min,cs,"zero, transferred",MLP,Ausgrid,299,-0.062614635,0.0,-0.8991304347826087,2.1743146434598843e-41,zero,4.783492215611746e-40
+one step at 30 min,cs,"zero, same",MLP,PVDAQ,8,0.060402483,0.0,1.0,0.0078125,zero,0.0859375
+one step at 30 min,cs,"zero, transferred",MLP,PVDAQ,8,-0.04189077,0.0,-0.6111111111111112,0.1484375,zero,0.296875
+one step at 30 min,cs,"zero, same",LSTM,HKUST,37,0.029158019,0.0,0.6216216216216216,0.0006420698773581535,zero,0.010915187915088609
+one step at 30 min,cs,"zero, transferred",LSTM,HKUST,37,-0.03292428,0.0,-0.5305832147937412,0.004124105369555764,zero,0.04948926443466917
+one step at 30 min,cs,"zero, same",LSTM,Ausgrid,299,0.0037296312,0.0,0.21190635451505016,0.0014935134491881282,zero,0.02389621518701005
+one step at 30 min,cs,"zero, transferred",LSTM,Ausgrid,299,-0.07436264,0.0,-0.9235674470457079,1.4230726433611224e-43,zero,3.2730670797305814e-42
+one step at 30 min,cs,"zero, same",LSTM,PVDAQ,8,0.060379907,0.0,0.8333333333333334,0.0390625,zero,0.1953125
+one step at 30 min,cs,"zero, transferred",LSTM,PVDAQ,8,-0.054720946,0.0,-0.8333333333333334,0.0390625,zero,0.1953125
+one step at 30 min,cs,"zero, same",Transformer,HKUST,37,0.035358034,0.0,0.6984352773826458,9.654319728724658e-05,zero,0.0017377775511704385
+one step at 30 min,cs,"zero, transferred",Transformer,HKUST,37,-0.039861836,0.0,-0.561877667140825,0.002268537733471021,zero,0.031759528268594295
+one step at 30 min,cs,"zero, same",Transformer,Ausgrid,299,0.0042958246,0.0,0.21016722408026756,0.0016333989339949054,zero,0.02450098400992358
+one step at 30 min,cs,"zero, transferred",Transformer,Ausgrid,299,-0.08300726,0.0,-0.9320847268673356,2.389800331899523e-44,zero,5.7355207965588556e-43
+one step at 30 min,cs,"zero, same",Transformer,PVDAQ,8,0.051789038,0.0,0.7222222222222222,0.078125,zero,0.234375
+one step at 30 min,cs,"zero, transferred",Transformer,PVDAQ,8,-0.067506045,0.0,-0.9444444444444444,0.015625,zero,0.125
+one step at 30 min,cs,"zero, same",GBM,HKUST,37,0.026401732,0.0,0.4395448079658606,0.018893992484663613,zero,0.1322579473926453
+one step at 30 min,cs,"zero, transferred",GBM,HKUST,37,-0.015899858,0.0,-0.4310099573257468,0.021463447003043257,zero,0.1322579473926453
+one step at 30 min,cs,"zero, same",GBM,Ausgrid,299,0.021724217,0.0,0.5309698996655519,1.7498719810424576e-15,zero,3.4997439620849155e-14
+one step at 30 min,cs,"zero, transferred",GBM,Ausgrid,299,-0.047458183,0.0,-0.8383946488294315,3.271418159234137e-36,zero,6.869978134391688e-35
+one step at 30 min,cs,"zero, same",GBM,PVDAQ,8,0.07920239,0.0,1.0,0.0078125,zero,0.0859375
+one step at 30 min,cs,"zero, transferred",GBM,PVDAQ,8,-0.023981286,0.0,-0.3888888888888889,0.3828125,zero,0.3828125
+180 min,pers,same vs transferred,MLP,HKUST,37,0.5050848,0.38151938,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+180 min,pers,same vs transferred,MLP,Ausgrid,299,0.47638074,0.38622755,1.0,8.866173003076835e-51,same vs transferred,1.0639407603692203e-49
+180 min,pers,same vs transferred,MLP,PVDAQ,8,0.53146195,0.41662222,1.0,0.0078125,same vs transferred,0.03125
+180 min,pers,same vs transferred,LSTM,HKUST,37,0.5230024,0.3803591,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+180 min,pers,same vs transferred,LSTM,Ausgrid,299,0.5031784,0.37137133,0.9908584169453735,6.908811705119459e-50,same vs transferred,6.90881170511946e-49
+180 min,pers,same vs transferred,LSTM,PVDAQ,8,0.5400607,0.41774008,1.0,0.0078125,same vs transferred,0.03125
+180 min,pers,same vs transferred,Transformer,HKUST,37,0.51846445,0.40251425,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+180 min,pers,same vs transferred,Transformer,Ausgrid,299,0.50362086,0.35985804,0.9738684503901895,2.9856574207412844e-48,same vs transferred,2.687091678667156e-47
+180 min,pers,same vs transferred,Transformer,PVDAQ,8,0.5428214,0.4266249,1.0,0.0078125,same vs transferred,0.03125
+180 min,pers,same vs transferred,GBM,HKUST,37,0.506432,0.4084544,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+180 min,pers,same vs transferred,GBM,Ausgrid,299,0.5036254,0.38774967,1.0,8.866173003076835e-51,same vs transferred,1.0639407603692203e-49
+180 min,pers,same vs transferred,GBM,PVDAQ,8,0.55337024,0.4300638,1.0,0.0078125,same vs transferred,0.03125
+180 min,pers,between models,MLP vs LSTM,HKUST,37,0.38151938,0.3803591,0.15220483641536273,0.42841404819046147,between models,1.0
+180 min,pers,between models,MLP vs Transformer,HKUST,37,0.38151938,0.40251425,-0.871977240398293,2.4441396817564964e-07,between models,2.4441396817564964e-06
+180 min,pers,between models,MLP vs GBM,HKUST,37,0.38151938,0.4084544,-0.9971550497866287,2.9103830456733704e-11,between models,4.0745362639427185e-10
+180 min,pers,between models,LSTM vs Transformer,HKUST,37,0.3803591,0.40251425,-0.9886201991465149,1.0186340659856796e-10,between models,1.3242242857813835e-09
+180 min,pers,between models,LSTM vs GBM,HKUST,37,0.3803591,0.4084544,-1.0,1.4551915228366852e-11,between models,2.1827872842550278e-10
+180 min,pers,between models,Transformer vs GBM,HKUST,37,0.40251425,0.4084544,-0.4879089615931721,0.008744932885747403,between models,0.06995946308597922
+180 min,pers,between models,MLP vs LSTM,Ausgrid,299,0.38622755,0.37137133,0.3756967670011148,1.79432343158578e-08,between models,2.1531881179029362e-07
+180 min,pers,between models,MLP vs Transformer,Ausgrid,299,0.38622755,0.35985804,0.6356744704570791,1.6165328018262014e-21,between models,2.7481057631045426e-20
+180 min,pers,between models,MLP vs GBM,Ausgrid,299,0.38622755,0.38774967,0.3724860646599777,2.3691498004372202e-08,between models,2.606064780480942e-07
+180 min,pers,between models,LSTM vs Transformer,Ausgrid,299,0.37137133,0.35985804,0.7219620958751394,2.7560790731050397e-27,between models,4.9609423315890715e-26
+180 min,pers,between models,LSTM vs GBM,Ausgrid,299,0.37137133,0.38774967,-0.3443478260869565,2.457601150613827e-07,between models,2.4441396817564964e-06
+180 min,pers,between models,Transformer vs GBM,Ausgrid,299,0.35985804,0.38774967,-0.6259085841694537,6.5481135747628425e-21,between models,1.0476981719620548e-19
+180 min,pers,between models,MLP vs LSTM,PVDAQ,8,0.41662222,0.41774008,-0.1111111111111111,0.84375,between models,1.0
+180 min,pers,between models,MLP vs Transformer,PVDAQ,8,0.41662222,0.4266249,-0.2777777777777778,0.546875,between models,1.0
+180 min,pers,between models,MLP vs GBM,PVDAQ,8,0.41662222,0.4300638,-0.3333333333333333,0.4609375,between models,1.0
+180 min,pers,between models,LSTM vs Transformer,PVDAQ,8,0.41774008,0.4266249,-0.6111111111111112,0.1484375,between models,0.890625
+180 min,pers,between models,LSTM vs GBM,PVDAQ,8,0.41774008,0.4300638,-0.7222222222222222,0.078125,between models,0.546875
+180 min,pers,between models,Transformer vs GBM,PVDAQ,8,0.4266249,0.4300638,-0.05555555555555555,0.9453125,between models,1.0
+180 min,pers,"zero, same",MLP,HKUST,37,0.5050848,0.0,1.0,1.4551915228366852e-11,zero,2.3283064365386963e-10
+180 min,pers,"zero, transferred",MLP,HKUST,37,0.38151938,0.0,1.0,1.4551915228366852e-11,zero,2.3283064365386963e-10
+180 min,pers,"zero, same",MLP,Ausgrid,299,0.47638074,0.0,0.9865328874024526,1.8133653456647066e-49,zero,4.2243752253136915e-48
+180 min,pers,"zero, transferred",MLP,Ausgrid,299,0.38622755,0.0,0.9854180602006689,2.323815301870812e-49,zero,4.2243752253136915e-48
+180 min,pers,"zero, same",MLP,PVDAQ,8,0.53146195,0.0,1.0,0.0078125,zero,0.0625
+180 min,pers,"zero, transferred",MLP,PVDAQ,8,0.41662222,0.0,1.0,0.0078125,zero,0.0625
+180 min,pers,"zero, same",LSTM,HKUST,37,0.5230024,0.0,1.0,1.4551915228366852e-11,zero,2.3283064365386963e-10
+180 min,pers,"zero, transferred",LSTM,HKUST,37,0.3803591,0.0,1.0,1.4551915228366852e-11,zero,2.3283064365386963e-10
+180 min,pers,"zero, same",LSTM,Ausgrid,299,0.5031784,0.0,0.9866220735785953,1.7777176892893854e-49,zero,4.2243752253136915e-48
+180 min,pers,"zero, transferred",LSTM,Ausgrid,299,0.37137133,0.0,0.986577480490524,1.7954534484766426e-49,zero,4.2243752253136915e-48
+180 min,pers,"zero, same",LSTM,PVDAQ,8,0.5400607,0.0,1.0,0.0078125,zero,0.0625
+180 min,pers,"zero, transferred",LSTM,PVDAQ,8,0.41774008,0.0,1.0,0.0078125,zero,0.0625
+180 min,pers,"zero, same",Transformer,HKUST,37,0.51846445,0.0,1.0,1.4551915228366852e-11,zero,2.3283064365386963e-10
+180 min,pers,"zero, transferred",Transformer,HKUST,37,0.40251425,0.0,1.0,1.4551915228366852e-11,zero,2.3283064365386963e-10
+180 min,pers,"zero, same",Transformer,Ausgrid,299,0.50362086,0.0,0.986577480490524,1.7954534484766426e-49,zero,4.2243752253136915e-48
+180 min,pers,"zero, transferred",Transformer,Ausgrid,299,0.35985804,0.0,0.9866666666666667,1.760156343880705e-49,zero,4.2243752253136915e-48
+180 min,pers,"zero, same",Transformer,PVDAQ,8,0.5428214,0.0,1.0,0.0078125,zero,0.0625
+180 min,pers,"zero, transferred",Transformer,PVDAQ,8,0.4266249,0.0,1.0,0.0078125,zero,0.0625
+180 min,pers,"zero, same",GBM,HKUST,37,0.506432,0.0,1.0,1.4551915228366852e-11,zero,2.3283064365386963e-10
+180 min,pers,"zero, transferred",GBM,HKUST,37,0.4084544,0.0,1.0,1.4551915228366852e-11,zero,2.3283064365386963e-10
+180 min,pers,"zero, same",GBM,Ausgrid,299,0.5036254,0.0,0.9866666666666667,1.760156343880705e-49,zero,4.2243752253136915e-48
+180 min,pers,"zero, transferred",GBM,Ausgrid,299,0.38774967,0.0,0.9866220735785953,1.7777176892893854e-49,zero,4.2243752253136915e-48
+180 min,pers,"zero, same",GBM,PVDAQ,8,0.55337024,0.0,1.0,0.0078125,zero,0.0625
+180 min,pers,"zero, transferred",GBM,PVDAQ,8,0.4300638,0.0,1.0,0.0078125,zero,0.0625
+180 min,cs,same vs transferred,MLP,HKUST,37,0.24825697,0.058651507,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+180 min,cs,same vs transferred,MLP,Ausgrid,299,0.18687378,0.046401575,1.0,8.866173003076835e-51,same vs transferred,1.0639407603692203e-49
+180 min,cs,same vs transferred,MLP,PVDAQ,8,0.2467659,0.06285286,1.0,0.0078125,same vs transferred,0.03125
+180 min,cs,same vs transferred,LSTM,HKUST,37,0.27557805,0.05635029,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+180 min,cs,same vs transferred,LSTM,Ausgrid,299,0.22805719,0.027200693,0.990546265328874,7.408106546835674e-50,same vs transferred,7.408106546835675e-49
+180 min,cs,same vs transferred,LSTM,PVDAQ,8,0.25988665,0.06253791,1.0,0.0078125,same vs transferred,0.03125
+180 min,cs,same vs transferred,Transformer,HKUST,37,0.26836333,0.0903404,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+180 min,cs,same vs transferred,Transformer,Ausgrid,299,0.22815496,0.008758058,0.9747157190635451,2.4782031817560914e-48,same vs transferred,2.2303828635804824e-47
+180 min,cs,same vs transferred,Transformer,PVDAQ,8,0.26444617,0.07571791,1.0,0.0078125,same vs transferred,0.03125
+180 min,cs,same vs transferred,GBM,HKUST,37,0.25038216,0.09955952,1.0,1.4551915228366852e-11,same vs transferred,1.1641532182693481e-10
+180 min,cs,same vs transferred,GBM,Ausgrid,299,0.22837017,0.04862456,1.0,8.866173003076835e-51,same vs transferred,1.0639407603692203e-49
+180 min,cs,same vs transferred,GBM,PVDAQ,8,0.28225163,0.081936315,1.0,0.0078125,same vs transferred,0.03125
+180 min,cs,between models,MLP vs LSTM,HKUST,37,0.058651507,0.05635029,0.16642958748221906,0.3859146132308524,between models,1.0
+180 min,cs,between models,MLP vs Transformer,HKUST,37,0.058651507,0.0903404,-0.8662873399715505,3.1478703022003174e-07,between models,3.462657332420349e-06
+180 min,cs,between models,MLP vs GBM,HKUST,37,0.058651507,0.09955952,-0.9971550497866287,2.9103830456733704e-11,between models,4.0745362639427185e-10
+180 min,cs,between models,LSTM vs Transformer,HKUST,37,0.05635029,0.0903404,-0.9829302987197724,2.0372681319713593e-10,between models,2.648448571562767e-09
+180 min,cs,between models,LSTM vs GBM,HKUST,37,0.05635029,0.09955952,-1.0,1.4551915228366852e-11,between models,2.1827872842550278e-10
+180 min,cs,between models,Transformer vs GBM,HKUST,37,0.0903404,0.09955952,-0.4822190611664296,0.009616298644687049,between models,0.07693038915749639
+180 min,cs,between models,MLP vs LSTM,Ausgrid,299,0.046401575,0.027200693,0.3315496098104794,6.726745442518435e-07,between models,6.726745442518435e-06
+180 min,cs,between models,MLP vs Transformer,Ausgrid,299,0.046401575,0.008758058,0.6099442586399109,6.15785278815851e-20,between models,1.0468349739869468e-18
+180 min,cs,between models,MLP vs GBM,Ausgrid,299,0.046401575,0.04862456,0.378149386845039,1.4489261784545097e-08,between models,1.7387114141454117e-07
+180 min,cs,between models,LSTM vs Transformer,Ausgrid,299,0.027200693,0.008758058,0.7274470457079153,1.1201794781932902e-27,between models,2.0163230607479224e-26
+180 min,cs,between models,LSTM vs GBM,Ausgrid,299,0.027200693,0.04862456,-0.30439241917502785,5.065092353611451e-06,between models,4.558583118250306e-05
+180 min,cs,between models,Transformer vs GBM,Ausgrid,299,0.008758058,0.04862456,-0.5888517279821628,1.0906935817649814e-18,between models,1.7451097308239702e-17
+180 min,cs,between models,MLP vs LSTM,PVDAQ,8,0.06285286,0.06253791,-0.05555555555555555,0.9453125,between models,1.0
+180 min,cs,between models,MLP vs Transformer,PVDAQ,8,0.06285286,0.07571791,-0.2222222222222222,0.640625,between models,1.0
+180 min,cs,between models,MLP vs GBM,PVDAQ,8,0.06285286,0.081936315,-0.3333333333333333,0.4609375,between models,1.0
+180 min,cs,between models,LSTM vs Transformer,PVDAQ,8,0.06253791,0.07571791,-0.6111111111111112,0.1484375,between models,0.890625
+180 min,cs,between models,LSTM vs GBM,PVDAQ,8,0.06253791,0.081936315,-0.7777777777777778,0.0546875,between models,0.3828125
+180 min,cs,between models,Transformer vs GBM,PVDAQ,8,0.07571791,0.081936315,-0.1111111111111111,0.84375,between models,1.0
+180 min,cs,"zero, same",MLP,HKUST,37,0.24825697,0.0,0.9886201991465149,1.0186340659856796e-10,zero,1.5279510989785194e-09
+180 min,cs,"zero, transferred",MLP,HKUST,37,0.058651507,0.0,0.40825035561877665,0.029801455457345583,zero,0.1788087327440735
+180 min,cs,"zero, same",MLP,Ausgrid,299,0.18687378,0.0,0.9183946488294314,4.17243200976207e-43,zero,8.762107220500347e-42
+180 min,cs,"zero, transferred",MLP,Ausgrid,299,0.046401575,0.0,0.4967670011148272,9.673721189397857e-14,zero,1.8380070259855926e-12
+180 min,cs,"zero, same",MLP,PVDAQ,8,0.2467659,0.0,0.9444444444444444,0.015625,zero,0.140625
+180 min,cs,"zero, transferred",MLP,PVDAQ,8,0.06285286,0.0,0.4444444444444444,0.3125,zero,0.59375
+180 min,cs,"zero, same",LSTM,HKUST,37,0.27557805,0.0,0.9971550497866287,2.9103830456733704e-11,zero,4.94765117764473e-10
+180 min,cs,"zero, transferred",LSTM,HKUST,37,0.05635029,0.0,0.3655761024182077,0.05274487395945471,zero,0.26372436979727354
+180 min,cs,"zero, same",LSTM,Ausgrid,299,0.22805719,0.0,0.9399777034559643,4.5082062701004255e-45,zero,1.0368874421230978e-43
+180 min,cs,"zero, transferred",LSTM,Ausgrid,299,0.027200693,0.0,0.4842363433667782,3.943695597837218e-13,zero,7.098652076106992e-12
+180 min,cs,"zero, same",LSTM,PVDAQ,8,0.25988665,0.0,0.9444444444444444,0.015625,zero,0.140625
+180 min,cs,"zero, transferred",LSTM,PVDAQ,8,0.06253791,0.0,0.5555555555555556,0.1953125,zero,0.59375
+180 min,cs,"zero, same",Transformer,HKUST,37,0.26836333,0.0,0.9914651493598862,7.275957614183426e-11,zero,1.1641532182693481e-09
+180 min,cs,"zero, transferred",Transformer,HKUST,37,0.0903404,0.0,0.5647226173541963,0.0021441297431010753,zero,0.023585427174111828
+180 min,cs,"zero, same",Transformer,Ausgrid,299,0.22815496,0.0,0.9265551839464883,7.624606066635599e-44,zero,1.6774133346598316e-42
+180 min,cs,"zero, transferred",Transformer,Ausgrid,299,0.008758058,0.0,0.31130434782608696,3.0761935027548828e-06,zero,3.9990515535813476e-05
+180 min,cs,"zero, same",Transformer,PVDAQ,8,0.26444617,0.0,0.9444444444444444,0.015625,zero,0.140625
+180 min,cs,"zero, transferred",Transformer,PVDAQ,8,0.07571791,0.0,0.5555555555555556,0.1953125,zero,0.59375
+180 min,cs,"zero, same",GBM,HKUST,37,0.25038216,0.0,0.9829302987197724,2.0372681319713593e-10,zero,2.852175384759903e-09
+180 min,cs,"zero, transferred",GBM,HKUST,37,0.09955952,0.0,0.5789473684210527,0.0016086057148640975,zero,0.01930326857836917
+180 min,cs,"zero, same",GBM,Ausgrid,299,0.22837017,0.0,0.9490301003344481,6.5433887268615074e-46,zero,1.5704132944467618e-44
+180 min,cs,"zero, transferred",GBM,Ausgrid,299,0.04862456,0.0,0.5027424749163879,4.8893499638827975e-14,zero,9.778699927765594e-13
+180 min,cs,"zero, same",GBM,PVDAQ,8,0.28225163,0.0,1.0,0.0078125,zero,0.078125
+180 min,cs,"zero, transferred",GBM,PVDAQ,8,0.081936315,0.0,0.6111111111111112,0.1484375,zero,0.59375

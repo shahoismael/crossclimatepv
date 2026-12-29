@@ -1,132 +1,78 @@
-# Environment
+# Environment and run order
 
-Two runtimes. MATLAB trains the neural baselines and runs the transfer matrix;
-Python runs the gradient-boosting baseline, every statistical test, the
-confound controls, aggregation and all figures.
+MATLAB R2025b with the Deep Learning Toolbox, and Python 3.10 with the packages in
+`requirements.txt`.
 
-## MATLAB
-
-| | |
-|---|---|
-| Version | R2025b |
-| Required toolbox | Deep Learning Toolbox |
-| Statistics and Machine Learning Toolbox | **not** required |
-
-The Statistics and Machine Learning Toolbox is deliberately not a dependency.
-Every statistical test in the paper (Wilcoxon signed-rank, Holm–Bonferroni
-correction, matched-pairs rank-biserial effect size) runs in Python with
-SciPy, so a MATLAB licence without that toolbox reproduces the full pipeline.
-
-### Where the data lives
-
-No script hardcodes a path. Every one calls `crossclimatepv_config()`, which
-resolves the data directory in this order:
-
-1. the `CROSSCLIMATEPV_DATA` environment variable, if set
-2. otherwise `data/` inside this repository
-
-The archives are roughly 20 GB, so they normally sit outside the repository:
-
-```matlab
-setenv('CROSSCLIMATEPV_DATA', 'D:\pv_data')   % from inside MATLAB
-```
-
-```powershell
-$env:CROSSCLIMATEPV_DATA = "D:\pv_data"       # PowerShell
-export CROSSCLIMATEPV_DATA=/mnt/pv_data       # Linux / macOS
-```
-
-Expected layout under that directory:
+Set `CROSSCLIMATEPV_DATA` to the folder that holds the four source archives, or place
+them in `data/`:
 
 ```
-1_DKASC_AliceSprings_AU/
+1_DKASC_AliceSprings_AU/   90-Site_DKA-M3_A-Phase.csv (array 14)
 2_HKUST_Rooftop_HK/
 3_Ausgrid_Sydney_AU/
 4_PVDAQ_NREL_US/
 ```
 
-`crossclimatepv_config()` fails with the expected layout printed if none of the
-four are found, rather than failing later with an opaque file-not-found.
-Generated output (`harmonized/`, `protocol/`, `results/`, `leaderboard/`) is
-created under the same directory as the pipeline runs.
-
-MATLAB scripts, in run order:
-
-```
-crossclimatepv_config.m      resolves the data directory (called by all)
-run_harmonization.m          import and harmonize the four archives
-phase2_protocol_design.m     splits, capacity constants, rare-event labels
-phase3_step1_persistence.m   naive persistence reference
-phase3_step2_mlp.m
-phase3_step3_lstm.m
-phase3_step4_transformer.m
-phase6a_build_transfer_cache.m
-phase6b_run_transfer_matrix.m
-phase7_tune_hyperparams.m    12 configs per model, dev climate HKUST
-phase9_multihorizon.m        15 / 30 / 60 / 180 minutes
-phase10_rare_event_sensitivity.m   405 threshold settings per dataset
+```powershell
+$env:CROSSCLIMATEPV_DATA = "D:\pv_data"
 ```
 
-## Python
+Run all scripts from the folder `code/`. Working files are written to the data folder,
+results to `results/` and figures to `figures/`.
 
-Python 3.11. See `requirements.txt`.
+## 1. Data
 
-```
-phase8_transfer_significance.py      Wilcoxon, Holm, effect size
-phase11_gbm_and_weather.py           gradient boosting + weather ablation
-phase12_consolidate_numbers.py       FINAL_NUMBERS.md / .json
-phase13_confound_controls.py         controls A, B, C
-phase14_within_dataset_controls.py   controls D, E
-phase19_feature_control.py           control F, feature-set control
-phase6c_aggregate_transfer.py
-phase9b_aggregate_horizons.py
-phase10b_aggregate_rare_sensitivity.py
-phase16_missing_figures.py
-phase17_export_release_protocol.py   writes protocol/ in this repository
-```
+| Script | Purpose |
+|---|---|
+| `import_dkasc.py`, `import_ausgrid.py`, `import_pvdaq.py` | import, clean and split three archives |
+| `run_harmonization.m`, `phase2_protocol_design.m` | import and split HKUST |
+| `export_protocol.py` | files in `protocol/` |
+| `make_series.py` | normalized power of the scored sites |
 
-## Determinism
+## 2. Neural networks
 
-Three seeds throughout: **42, 7, 123**. Reported values are the mean across
-seeds, with the standard deviation where stated.
+| Script | Purpose |
+|---|---|
+| `phase6a_build_transfer_cache.m` | model inputs, native intervals |
+| `phase6b_run_transfer_matrix.m` | transfer matrix with untuned settings (Control G) |
+| `phase7_tune_hyperparams.m` | 12 configurations per network, HKUST only |
+| `phase6b_run_transfer_matrix.m` | run again; now uses the tuned settings |
+| `v4_rows.py`, `build_v4_sets.py`, `run_v4.m` | 30 min data and longer horizons |
+| `build_v6_sets.py DKASC HKUST Ausgrid PVDAQ`, `run_v6.m` | remaining networks, more seeds, Controls I and J |
 
-Test-window sampling uses a separate fixed seed, so every model in every
-experiment is scored on identical rows. Two caps apply and both matter when
-reading the numbers:
+`run_v4.m` and `run_v6.m` can be stopped and started again.
 
-- 2,000 test windows per site in the transfer matrix and the horizon sweep,
-  so all sixteen transfer cells stay comparable
-- 5,000 test rows per site in the rare-event sensitivity sweep
+## 3. Gradient boosting and analysis
 
-The rare-event prevalence figures quoted in the paper are measured over that
-sampled set on the scored sites, not over every test row in the archive. The
-counts in `protocol/rare_events_*.csv` are over **all** rows, which is why
-they differ.
+| Script | Purpose |
+|---|---|
+| `v6_gbm.py` | gradient boosting for all conditions |
+| `v6_rows.py`, `v6_stats.py` | reference forecasts, and squared errors by site and week |
+| `v6_tables.py`, `v6_intervals.py` | pooled gaps and 95% intervals |
+| `v6_more.py`, `v6_bias.py` | controls A, G and H, errors, variable periods, zones, tests, bias |
+| `v6_controls.py c15`, `v6_controls.py m30` | Controls B, D, E and the capacity check |
+| `irradiance_control.py`, `weather_inputs.py` | Control F and weather inputs |
+| `v6_checks.py` | negative forecasts and Ausgrid homes without output |
+| `v6_site_results.py`, `v6_write_tables.py`, `make_figures.py` | site results, tables and figures |
 
-Training budget is capped at 100,000 windows for the window-based models in
-every condition, including the pooled leave-one-climate-out folds. The MLP is
-capped at 150,000 rows, because its training unit is a row rather than an
-eight-step window. This asymmetry is disclosed in the paper.
+## Names of the data sets
 
-## Hardware
+| Prefix | Meaning |
+|---|---|
+| `c15` | one step ahead, native interval (15 min; 30 min for Ausgrid) |
+| `m30` | one step ahead, data averaged to 30 min |
+| `h30`, `h60`, `h180` | 30, 60 and 180 min ahead, native interval |
+| `g180` | 180 min ahead, data averaged to 30 min |
+| `p1`, `p180` | one step and 180 min ahead, 30 min data, site clear-sky profile (Control J) |
+| `un` | untuned settings (Control G) |
 
-Results are CPU-reproducible. GPU changes wall-clock time, not the reported
-metrics, beyond floating-point non-determinism smaller than the seed-to-seed
-standard deviation already reported.
+`LOCO_X` means training on the three archives other than X. A `~` at the end of a test
+set means that the day of year was shifted by half a year (Control I).
 
-## Reproducing without the source data
+## Note on this release
 
-The four source archives are not redistributed. Once you have obtained them
-from their original providers and run `run_harmonization.m`, the files in
-`protocol/` pin the evaluation exactly:
-
-- `splits_<dataset>.csv`: which site went in which split, and the date
-  boundary of each split
-- `capacity_<dataset>.csv`: the per-site normalization constant `c_i`, the
-  99.5th percentile of strictly positive output. Use these values; do not
-  recompute them.
-- `rare_events_<dataset>.csv`: rare-event label counts per site and split
-- `protocol_summary.csv`: per-dataset totals
-
-A correct harmonization reproduces 23,312,924 rows across 369 selected sites,
-of which 345 are scored.
+The networks were trained in several runs in December 2026. The scripts
+here follow the same steps in one order, with paths and comments tidied. The analysis
+scripts reproduce the tables and figures of the paper from the stored forecasts. The
+whole sequence has not been repeated from the source data in a single run, so small
+differences between runs are possible.

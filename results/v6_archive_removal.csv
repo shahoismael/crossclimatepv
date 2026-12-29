@@ -1,0 +1,121 @@
+Set,Model,Ref,Removed,gap
+one step,MLP,pers,none,0.08052998
+one step,MLP,pers,DKASC,0.084370956
+one step,MLP,pers,HKUST,0.08249088
+one step,MLP,pers,Ausgrid,0.02996685
+one step,MLP,pers,PVDAQ,0.08171884
+one step,MLP,cs,none,0.0958727
+one step,MLP,cs,DKASC,0.10029388
+one step,MLP,cs,HKUST,0.09919133
+one step,MLP,cs,Ausgrid,0.031435322
+one step,MLP,cs,PVDAQ,0.09712225
+one step,LSTM,pers,none,0.13529488
+one step,LSTM,pers,DKASC,0.11218361
+one step,LSTM,pers,HKUST,0.15905395
+one step,LSTM,pers,Ausgrid,0.038454764
+one step,LSTM,pers,PVDAQ,0.15039021
+one step,LSTM,cs,none,0.16115408
+one step,LSTM,cs,DKASC,0.13346852
+one step,LSTM,cs,HKUST,0.19067578
+one step,LSTM,cs,Ausgrid,0.040245358
+one step,LSTM,cs,PVDAQ,0.17893732
+one step,Transformer,pers,none,0.22386214
+one step,Transformer,pers,DKASC,0.21212114
+one step,Transformer,pers,HKUST,0.2262339
+one step,Transformer,pers,Ausgrid,0.058732867
+one step,Transformer,pers,PVDAQ,0.25621927
+one step,Transformer,cs,none,0.2660938
+one step,Transformer,cs,DKASC,0.2515612
+one step,Transformer,cs,HKUST,0.27098075
+one step,Transformer,cs,Ausgrid,0.061426435
+one step,Transformer,cs,PVDAQ,0.30439872
+one step,GBM,pers,none,0.107006155
+one step,GBM,pers,DKASC,0.11121635
+one step,GBM,pers,HKUST,0.11050052
+one step,GBM,pers,Ausgrid,0.02329696
+one step,GBM,pers,PVDAQ,0.110941
+one step,GBM,cs,none,0.12737435
+one step,GBM,cs,DKASC,0.13215804
+one step,GBM,cs,HKUST,0.13260758
+one step,GBM,cs,Ausgrid,0.02444122
+one step,GBM,cs,PVDAQ,0.13175866
+one step at 30 min,MLP,pers,none,0.036575146
+one step at 30 min,MLP,pers,DKASC,0.034479715
+one step at 30 min,MLP,pers,HKUST,0.03683976
+one step at 30 min,MLP,pers,Ausgrid,0.045552433
+one step at 30 min,MLP,pers,PVDAQ,0.037246868
+one step at 30 min,MLP,cs,none,0.044034123
+one step at 30 min,MLP,cs,DKASC,0.041621983
+one step at 30 min,MLP,cs,HKUST,0.0445499
+one step at 30 min,MLP,cs,Ausgrid,0.053984083
+one step at 30 min,MLP,cs,PVDAQ,0.04466684
+one step at 30 min,LSTM,pers,none,0.06454183
+one step at 30 min,LSTM,pers,DKASC,0.061030284
+one step at 30 min,LSTM,pers,HKUST,0.06688753
+one step at 30 min,LSTM,pers,Ausgrid,0.0590989
+one step at 30 min,LSTM,pers,PVDAQ,0.066725396
+one step at 30 min,LSTM,cs,none,0.077381566
+one step at 30 min,LSTM,cs,DKASC,0.07328009
+one step at 30 min,LSTM,cs,HKUST,0.08036339
+one step at 30 min,LSTM,cs,Ausgrid,0.069802806
+one step at 30 min,LSTM,cs,PVDAQ,0.07987752
+one step at 30 min,Transformer,pers,none,0.07274913
+one step at 30 min,Transformer,pers,DKASC,0.06630501
+one step at 30 min,Transformer,pers,HKUST,0.078557804
+one step at 30 min,Transformer,pers,Ausgrid,0.066028915
+one step at 30 min,Transformer,pers,PVDAQ,0.074935585
+one step at 30 min,Transformer,cs,none,0.08696607
+one step at 30 min,Transformer,cs,DKASC,0.079285346
+one step at 30 min,Transformer,cs,HKUST,0.094177514
+one step at 30 min,Transformer,cs,Ausgrid,0.077782765
+one step at 30 min,Transformer,cs,PVDAQ,0.08946896
+one step at 30 min,GBM,pers,none,0.05622208
+one step at 30 min,GBM,pers,DKASC,0.05295427
+one step at 30 min,GBM,pers,HKUST,0.05762905
+one step at 30 min,GBM,pers,Ausgrid,0.039000496
+one step at 30 min,GBM,pers,PVDAQ,0.060622603
+one step at 30 min,GBM,cs,none,0.06728725
+one step at 30 min,GBM,cs,DKASC,0.06334934
+one step at 30 min,GBM,cs,HKUST,0.069227204
+one step at 30 min,GBM,cs,Ausgrid,0.04639472
+one step at 30 min,GBM,cs,PVDAQ,0.07238576
+180 min,MLP,pers,none,0.09443048
+180 min,MLP,pers,DKASC,0.076948464
+180 min,MLP,pers,HKUST,0.11135024
+180 min,MLP,pers,Ausgrid,0.13001168
+180 min,MLP,pers,PVDAQ,0.091955066
+180 min,MLP,cs,none,0.14699309
+180 min,MLP,cs,DKASC,0.12012192
+180 min,MLP,cs,HKUST,0.1746464
+180 min,MLP,cs,Ausgrid,0.20076515
+180 min,MLP,cs,PVDAQ,0.14180896
+180 min,LSTM,pers,none,0.13293388
+180 min,LSTM,pers,DKASC,0.114269376
+180 min,LSTM,pers,HKUST,0.1427691
+180 min,LSTM,pers,Ausgrid,0.11652252
+180 min,LSTM,pers,PVDAQ,0.14523736
+180 min,LSTM,cs,none,0.20312752
+180 min,LSTM,cs,DKASC,0.17472629
+180 min,LSTM,cs,HKUST,0.2188392
+180 min,LSTM,cs,Ausgrid,0.18015379
+180 min,LSTM,cs,PVDAQ,0.220895
+180 min,Transformer,pers,none,0.14033979
+180 min,Transformer,pers,DKASC,0.13835564
+180 min,Transformer,pers,HKUST,0.14272895
+180 min,Transformer,pers,Ausgrid,0.098658055
+180 min,Transformer,pers,PVDAQ,0.14587113
+180 min,Transformer,cs,none,0.21466017
+180 min,Transformer,cs,DKASC,0.21215113
+180 min,Transformer,cs,HKUST,0.2186369
+180 min,Transformer,cs,Ausgrid,0.15261751
+180 min,Transformer,cs,PVDAQ,0.2220556
+180 min,GBM,pers,none,0.11428979
+180 min,GBM,pers,DKASC,0.11229882
+180 min,GBM,pers,HKUST,0.11840424
+180 min,GBM,pers,Ausgrid,0.09041175
+180 min,GBM,pers,PVDAQ,0.115820915
+180 min,GBM,cs,none,0.1774456
+180 min,GBM,cs,DKASC,0.17427054
+180 min,GBM,cs,HKUST,0.18427771
+180 min,GBM,cs,Ausgrid,0.14091623
+180 min,GBM,cs,PVDAQ,0.17942864

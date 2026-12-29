@@ -8,8 +8,10 @@ data/*
 !data/.gitkeep
 *.mat
 
-# Large harmonized protocol files live on Hugging Face, not here
-protocol/*_labeled.csv
+# Labeled series contain measurements and are never published
+*_labeled.csv
+*.pkl
+*.npz
 
 # Python
 __pycache__/
@@ -21,3 +23,6 @@ venv/
 slprj/
 *.asv
 *.autosave
+
+# Generated figures
+figures/
